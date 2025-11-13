@@ -1,3 +1,5 @@
+// TODO: Remove this example test and add tests for redirect logic
+
 import { env, createExecutionContext, waitOnExecutionContext, SELF } from 'cloudflare:test';
 import { describe, it, expect } from 'vitest';
 import worker from '../src';

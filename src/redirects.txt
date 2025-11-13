@@ -1,0 +1,2 @@
+/example -> https://www.example.com
+/hs/clone -> https://raw.githubusercontent.com/martasskv5/helperScripts/refs/heads/master/Clone-Primary-Monitor.ps1
